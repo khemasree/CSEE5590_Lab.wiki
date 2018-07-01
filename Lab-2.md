@@ -1,3 +1,10 @@
+YouTube Link:
+https://www.youtube.com/watch?v=HbC8LBabWNo&feature=youtu.be
+
+Team-9:
+Sai Priyanka Gurajada, ID:11
+Hemasree Koganti, ID:15
+
 1) Pick any dataset from the dataset sheet in the class sheet and make one prediction model using your imagination with Linear Discriminant Analysis*.
 a. In the report provide convincible explanations about the difference between Logistic Regression and Linear Discriminant Analysis.
 
