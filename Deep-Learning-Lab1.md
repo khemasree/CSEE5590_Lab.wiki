@@ -70,5 +70,9 @@ Code Snippet:
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/RMSProp%20Optimizer%2CLearning%20rate-0.1%2C%20output.PNG)
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/RMSProp%20Optimizer%2CLearning%20rate-0.1%2C%20graputput.PNG)
 
+### Low average loss is for Gradient Optimizer with learning rate 0.2
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/2)LR-0.2%2C%20GradientDescentOptimizer%20output.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/2.LR-0.2%2C%20GradientDescentOptimizer%20graph.PNG)
+
 ### TensorFlow
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/Tensorflow2.PNG)
