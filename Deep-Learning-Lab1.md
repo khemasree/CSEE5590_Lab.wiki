@@ -1,5 +1,5 @@
 
-# Program-1
+## Program-1
 
 Implemented logistic regression with "Load Breast Cancer" dataset  imported from sklearn datasets. Set seed value so that it generates random values every time.Used sigmoid and reduce mean function to calculate the loss.
 
@@ -21,7 +21,7 @@ Dataset:
 
 ### RMSPropOptimizer, Learning Rate-0.0001 
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1.LR-0.0001%2C%20RMSPropOptimizer%20output.PNG)
-### RMSPropOptimizer, Learning Rate-0.01
+### RMSPropOptimizer, Learning Rate-0.1
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1.LR-0.1%2C%20RMSPropOptimizer%20output.PNG)
 
 ### AdaGradOptimizer, Learning Rate-0.0001
@@ -32,7 +32,7 @@ Dataset:
 ### AdamOptimizer, Learning Rate-0.0001
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1.LR-0.0001%2CAdamOptimizer%20output.PNG)
 ### AdamOptimizer, Learning Rate-0.1
-![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1)LR-0.1%2CAdamOptimizer%20output.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1.LR-0.0001%2CAdamOptimizer%20output.PNG)
 
 ### TensorFlow 
 
