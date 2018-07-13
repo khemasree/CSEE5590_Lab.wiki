@@ -10,23 +10,27 @@ For RMSPropOptimizer, with learning rate 0.0001 we got accuracy of 87 %. Below a
 
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/Observation_1.PNG)
 
+Dataset:
+
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1.Load%20breast%20cancer%20dataset.PNG)
+
 ### GradientDescentOptimizer, Learning rate-0.0001
-![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1)LR-0.0001%2C%20GradientDescentOptimizer%20output.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1.LR-0.0001%2C%20GradientDescentOptimizer%20output.PNG)
 ### GradientDescentOptimizer, Learning rate-0.1
-![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1)LR-0.0001%2C%20GradientDescentOptimizer%20output.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1.LR-0.1%2C%20GradientDescentOptimizer%20output.PNG)
 
 ### RMSPropOptimizer, Learning Rate-0.0001 
-![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1)LR-0.0001%2C%20RMSPropOptimizer%20output.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1.LR-0.0001%2C%20RMSPropOptimizer%20output.PNG)
 ### RMSPropOptimizer, Learning Rate-0.01
-![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1)LR-0.1%2C%20RMSPropOptimizer%20output.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1.LR-0.1%2C%20RMSPropOptimizer%20output.PNG)
 
 ### AdaGradOptimizer, Learning Rate-0.0001
-![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1)LR-0.0001%2CAdagradOptimizer%20output.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1.LR-0.0001%2CAdagradOptimizer%20output.PNG)
 ### AdaGradOptimizer, Learning Rate-0.1
-![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1)LR-0.1%2CAdagradOptimizer%20output.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1.LR-0.1%2CAdagradOptimizer%20output.PNG)
 
 ### AdamOptimizer, Learning Rate-0.0001
-![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1)LR-0.0001%2CAdamOptimizer%20output.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1.LR-0.0001%2CAdamOptimizer%20output.PNG)
 ### AdamOptimizer, Learning Rate-0.1
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/1)LR-0.1%2CAdamOptimizer%20output.PNG)
 
@@ -44,3 +48,27 @@ Below are the observations:
 
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/Observation_2.PNG) 
 
+Code Snippet:
+
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/Program2%2C%20Making%20zip%20file%20directory%20and%20providig%20path%20to%20it.PNG)
+
+### OutPut:
+
+### Adam Optimizer, Learning rate-0.1
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/Program-2-Learning%20rate-0.1%2C%20Adam%20Optimizer.%20output%20PNG.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/Program-2-Learning%20rate-0.1%2C%20Adam%20Optimizer.PNG)
+
+### Gradient Optimizer, Learning rate- 0.1
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/GradientDescent%2CLearning%20rate-0.1%2C%20output.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/GradientDescent%2CLearning%20rate-0.1%2C%20graph.PNG)
+
+### AdaGradOptimizer, Learning rate- 0.1
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/AdagradOptimizer%2CLearning%20rate-0.1%2C%20output.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/AdagradOptimizer%2CLearning%20rate-0.1%2C%20graph.PNG)
+
+### RMSProp Optimizer
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/RMSProp%20Optimizer%2CLearning%20rate-0.1%2C%20output.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/RMSProp%20Optimizer%2CLearning%20rate-0.1%2C%20graputput.PNG)
+
+### TensorFlow
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab3/Documentation/Tensorflow2.PNG)
