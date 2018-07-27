@@ -25,6 +25,11 @@ AdamOptimizer, Learning rate=0.01
 RMSPopOptimizer, Learning rate=0.01
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/text_cnn_output_rms.PNG)
 
+Tensor Flow:
+
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/cnn_text_accuracy.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/cnn_text_graph.PNG)
+
 
 2) Implemented text classification with RNN model for the same dataset used with CNN model and observed that the optimizers are only considering few words from the input text, resulting in more loss and less accuracy.
 Among all the optimizers used AdamOptimizer has more accuracy and less loss
@@ -42,6 +47,10 @@ RMSOptimizer, Learning rate=0.01
 AdamOptimizer, Learning rate=0.01
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/output_rnn_adam_1.PNG)
 
+Tensor Flow:
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/rnn_accuracy.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/rnn_loss.PNG)
+
 3) For the same dataset implemented text classification with both CNN and RNN models and we observed that the loss with CNN model is less when compared to RNN model for same optimizer and learning rate's.
 
 4) Implemented the image classification with CNN model using the traffic dataset from the link below.
@@ -50,3 +59,7 @@ AdamOptimizer, Learning rate=0.01
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/code_Q4.PNG)
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/4Q_observations.PNG)
 
+Tensor Flow:
+
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/cnn_image_scalar.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/cnn_image_graphs.PNG)
