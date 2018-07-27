@@ -28,6 +28,7 @@ RMSPopOptimizer, Learning rate=0.01
 Tensor Flow:
 
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/cnn_text_accuracy.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/cnn_text_loss.PNG)
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/cnn_text_graph.PNG)
 
 
