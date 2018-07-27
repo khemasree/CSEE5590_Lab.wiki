@@ -20,7 +20,7 @@ Below are the code and output snippets.
 
 AdamOptimizer, Learning rate=0.01
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/code_cnn_text_learning_rate_adam.PNG)
-![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/output_text_cnn_adam.PNG)
+![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/text_cnn_output.PNG)
 
 RMSPopOptimizer, Learning rate=0.01
 ![](https://github.com/khemasree/CSEE5590_Lab/blob/master/DL/DLLab4/Documentation/text_cnn_output_rms.PNG)
